@@ -1,0 +1,15 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker`, `podman` or `kubernetes` as the web container of the runtime's own project, its own start run as the host user, at the address the runtime gives it; Lando and Docksal are not proven for it yet.",
+  "\"` runs one of Kanboard's own console commands in its container,",
+  "` points the dashboard's Kanboard at the site as that account (a new API access token in the plugin's settings, never shown, in the place of its earlier one).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Kanboard step pack; `--run` runs the suite.",
+  "`bash cmd-kanboard-project.sh",
+  "`bash cmd-tools-kanboard-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "Kanboard",
+  "KANBOARD",
+  "Kanboard's own image (1.2.58 by default, `--release`) on the project's own MariaDB 11.4, on DDEV at https://"
+]
