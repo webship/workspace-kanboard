@@ -41,7 +41,7 @@ test('the manifest names the platform, and every file it names ships', () => {
   assert.deepStrictEqual(names, ['docker-compose.kanboard.yaml', 'kanboard-site.php', 'kanboard-serve.sh', 'site.feature']);
   assert.deepStrictEqual(manifest.features, ['features/kanboard.feature', 'features/kanboard-runtimes.feature']);
   assert.strictEqual(manifest.featuresSite, 'cmd-kanboard-project.sh ci-kanboard --install --add-users --sample-content --runtime docker', 'CI builds a site on Docker Compose for the features');
-  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.2' });
+  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.3' });
   assert.ok(manifest.summary.length <= 110, 'the catalogue line shows at most 110 characters');
 });
 
