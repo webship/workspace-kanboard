@@ -1,5 +1,9 @@
 # @webship.co/workspace-kanboard
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-kanboard) · [GitHub](https://github.com/webship/workspace-kanboard) · [Issues](https://github.com/webship/workspace-kanboard/issues) · [Releases](https://github.com/webship/workspace-kanboard/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/kanboard) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Kanboard, the open-source Kanban project management software, for the
 [Webship Workspace](https://github.com/webship/workspace), a container-based workspace (DDEV by default). The plugin
 brings:
@@ -30,6 +34,8 @@ bash core/scripts/plugins.sh --activate kanboard --with-needs
 bash core/scripts/plugins.sh --install kanboard --with-needs
 bash core/scripts/plugins.sh --configure kanboard
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require kanboard --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -245,6 +251,19 @@ as it found it.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Kanboard (the build makes them with its own tools).
+
+| User | Role in Kanboard | What they can do |
+| --- | --- | --- |
+| `owner` | Project Manager | Project settings, members, tasks |
+| `member` | Project Member | Creates and moves tasks |
+| `reader` | Project Viewer | Reads only |
+| `stranger` | (no membership) | Refused the project |
+
+Roles as Kanboard documents them: https://docs.kanboard.org/v1/user/users/
 
 ## License
 
